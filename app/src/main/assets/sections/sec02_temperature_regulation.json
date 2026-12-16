@@ -1,0 +1,1087 @@
+{
+  "sectionId": 2,
+  "sectionName": "Temperature Regulation",
+  "questionsCount": 72,
+  "questions": [
+    {
+      "id": "sec02_q01",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Body temperature is best defined as the balance between:",
+      "options": [
+        "Core blood flow and skin thickness",
+        "Heat production and heat loss",
+        "Sweating and urine output",
+        "Thyroid hormone and progesterone levels"
+      ],
+      "correctIndex": 1,
+      "explanation": "Body temperature represents the balance (homeostasis) between heat production (heat gain) and heat loss.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q02",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What is the normal value of human body temperature in degrees Celsius and Fahrenheit?",
+      "options": [
+        "35°C ± 0.5 (95.0°F)",
+        "36°C ± 0.2 (96.8°F)",
+        "37°C ± 0.5 (98.6°F)",
+        "38°C ± 0.5 (100.4°F)"
+      ],
+      "correctIndex": 2,
+      "explanation": "The normal value of body temperature is 37°C ± 0.5°C, which corresponds to 98.6°F.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q03",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What does the term 'core body temperature' specifically refer to?",
+      "options": [
+        "The temperature of the skin surface",
+        "The temperature of the internal structures (deep tissues) of the body",
+        "The temperature measured strictly in the axilla",
+        "The temperature of the scrotum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Core body temperature is the temperature of the internal structures (deep tissues) of the body.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q04",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Why does skin temperature differ from core body temperature?",
+      "options": [
+        "Skin contains brown fat and lacks thermoreceptors",
+        "Skin is directly affected by external environmental temperature, and the subcutaneous fat layer acts as an insulator",
+        "Skin has a higher metabolic rate than deep organs",
+        "Subcutaneous fat generates heat continuously through shivering"
+      ],
+      "correctIndex": 1,
+      "explanation": "Skin temperature differs from core temperature because skin is affected directly by the external environment and the subcutaneous fat layer acts as an insulator.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q05",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What thermal role does the subcutaneous fat layer play between the deep tissues and the skin?",
+      "options": [
+        "It increases tissue conductance to the maximum",
+        "It acts as an insulator",
+        "It stimulates sweating via the anterior hypothalamus",
+        "It serves as the primary site of radiation"
+      ],
+      "correctIndex": 1,
+      "explanation": "The subcutaneous fat layer acts as an insulator, helping account for why core deep-tissue temperature differs from skin temperature.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q06",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "How does normal oral temperature compare with normal rectal temperature?",
+      "options": [
+        "Oral temperature is normally 0.5°C higher than rectal temperature",
+        "Oral temperature is normally 0.5°C lower than rectal temperature",
+        "Oral temperature is normally 2.0°C lower than rectal temperature",
+        "Oral and rectal temperatures are always identical"
+      ],
+      "correctIndex": 1,
+      "explanation": "Oral temperature is normally 0.5°C lower than rectal temperature.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q07",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which of the following sets includes ONLY factors listed as affecting oral temperature measurements?",
+      "options": [
+        "Ingestion of hot or cold fluids, smoking, gum chewing, and mouth breathing",
+        "Urine flow, brown fat metabolism, and horripilation",
+        "Subcutaneous fat thickness, ovulation, and lactation",
+        "Humidity, fan airflow, and dark clothing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oral temperature is affected by ingestion of hot or cold fluids, smoking, gum chewing, and mouth breathing.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q08",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "At what specific temperature is the scrotum carefully regulated?",
+      "options": [
+        "37°C",
+        "36.7°C",
+        "32°C",
+        "28°C"
+      ],
+      "correctIndex": 2,
+      "explanation": "The temperature of the scrotum is carefully regulated at 32°C.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q09",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which instrument is used to measure human body temperature?",
+      "options": [
+        "Bomb calorimeter",
+        "Clinical thermometer",
+        "Glass microelectrode",
+        "Sphygmomanometer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Body temperature is measured using a clinical thermometer.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q10",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which of the following is NOT listed among the clinical sites used to measure body temperature?",
+      "options": [
+        "Under the tongue (mouth) and the axilla",
+        "The rectum and the ear",
+        "Freshly passed urine",
+        "The antecubital vein"
+      ],
+      "correctIndex": 3,
+      "explanation": "The measurement sites listed are the rectum, mouth (under the tongue), axilla, ear, and freshly passed urine.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q11",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Although measuring temperature in the rectum is not socially acceptable, in which patients is this site used?",
+      "options": [
+        "Athletes during heavy exercise",
+        "Children and unconscious patients",
+        "Adults in hot humid rooms",
+        "Pregnant women after ovulation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rectal temperature measurement is not socially acceptable for routine use in conscious adults, so it is used in children and unconscious patients.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q12",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which age-related order of normal body temperature from highest to lowest is correct?",
+      "options": [
+        "Adults > children > neonates",
+        "Children > neonates > adults",
+        "Neonates > children > adults",
+        "Adults > neonates > children"
+      ],
+      "correctIndex": 2,
+      "explanation": "Physiological body temperature varies with age in the order: neonates > children > adults.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q13",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Why do neonates and children have a higher body temperature than adults?",
+      "options": [
+        "They have thicker subcutaneous fat",
+        "Due to metabolic reactions of the growing tissues",
+        "They lack sweat glands in the skin",
+        "Due to higher progesterone levels"
+      ],
+      "correctIndex": 1,
+      "explanation": "Body temperature is higher in neonates > children > adults due to the metabolic reactions of growing tissues.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q14",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "When comparing a male and a female of the same age and weight, why is body temperature higher in the male?",
+      "options": [
+        "Males have more brown fat than females",
+        "Females have a greater proportion of metabolically inactive tissues (fats)",
+        "Males have higher circulating progesterone",
+        "Females lose more heat via urine and feces"
+      ],
+      "correctIndex": 1,
+      "explanation": "Body temperature is higher in males than females of the same age and weight due to the presence of inactive tissues (fats) in females.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q15",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What causes the physiological rise in a female's body temperature at and following ovulation?",
+      "options": [
+        "Release of progesterone, which has a thermogenic effect",
+        "Suppression of thyroid hormone secretion",
+        "Cutaneous vasodilation induced by the posterior hypothalamus",
+        "Increased loss of insensible water"
+      ],
+      "correctIndex": 0,
+      "explanation": "At and following ovulation, body temperature rises due to the release of progesterone, which exerts a thermogenic effect.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q16",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which two factors account for the physiological increase in body temperature during pregnancy?",
+      "options": [
+        "Decreased respiration and cutaneous vasoconstriction",
+        "Higher rate of metabolism (fetal tissues) and progesterone",
+        "Anorexia and apathy",
+        "Increased brown fat and shivering"
+      ],
+      "correctIndex": 1,
+      "explanation": "During pregnancy, body temperature rises due to a higher rate of metabolism from fetal tissues and elevated progesterone.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q17",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "According to circadian fluctuation data in the lecture, what is the typical morning oral temperature?",
+      "options": [
+        "37.5°C (± 0.5°C)",
+        "36.7°C (± 0.2°C)",
+        "35.8°C (± 0.3°C)",
+        "38.0°C (± 0.2°C)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Under circadian fluctuation, morning oral temperature is 36.7°C (± 0.2°C).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q18",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Why does body temperature increase during lactation?",
+      "options": [
+        "Due to reduced sweating",
+        "Due to a higher rate of metabolism in breast tissue",
+        "Due to peripheral vasoconstriction",
+        "Due to increased horripilation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lactation increases body temperature because of a higher rate of metabolism in breast tissue.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q19",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Variations in the levels of which two circulating hormones cause physiological variations in body temperature?",
+      "options": [
+        "Insulin and glucagon",
+        "Thyroid hormones and catecholamines",
+        "ADH and aldosterone",
+        "Prostaglandins and cytokines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Variations in circulating levels of thyroid hormones and catecholamines result in variations in body temperature (both are also listed under hormonal heat production).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q20",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "How do strong emotions (such as stress before a final exam) physiologically raise body temperature?",
+      "options": [
+        "By stopping all sweat evaporation",
+        "By causing unconscious tensing of muscles",
+        "By releasing endogenous pyrogens from Kupffer cells",
+        "By suppressing thyroid hormone release"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emotions elevate body temperature due to unconscious tensing of muscles.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q21",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "How do sleep and exercise influence body temperature?",
+      "options": [
+        "Temperature decreases with exercise and rises during sleep",
+        "Temperature rises with physical activity",
+        "Neither sleep nor exercise alters body temperature",
+        "Exercise lowers core temperature via anorexia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Under sleep and exercise variations, body temperature rises with activity.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q22",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Why is it essential for the body to regulate its temperature within a narrow range?",
+      "options": [
+        "Because enzyme systems have narrow temperature ranges for optimal function and chemical reaction speeds vary with temperature",
+        "Because blood viscosity becomes zero above 37°C",
+        "Because urine cannot be formed below 38°C",
+        "Because brown fat only functions in adults at 40°C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Normal body function depends on relatively constant temperature because the speed of chemical reactions varies with temperature and enzyme systems have narrow ranges in which their function is optimal.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q23",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What is the MAJOR source of heat production in the human body?",
+      "options": [
+        "Assimilation of food",
+        "Muscle contraction",
+        "Radiation from the environment",
+        "Urine and feces"
+      ],
+      "correctIndex": 1,
+      "explanation": "Muscle contraction is explicitly identified as the major source of heat production.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q24",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which heat-producing tissue is specially important in infants because of its high rate of metabolism?",
+      "options": [
+        "Subcutaneous white fat",
+        "Brown fat",
+        "Skeletal tendon",
+        "Epithelial tissue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brown fat in infants has a high rate of metabolism and serves as an important way of heat production.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q25",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which of the following lists ALL five ways of heat production or heat gain?",
+      "options": [
+        "Conduction, radiation, convection, vaporization, and urine/feces",
+        "Muscle contraction, assimilation of food/metabolism, brown fat (infants), action of hormones, and from the environment",
+        "Shivering, cutaneous vasodilation, sweating, anorexia, and inertia",
+        "Endotoxins, cytokines, prostaglandins, shivering, and bradycardia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ways of heat production or heat gain are: muscle contraction, assimilation of food or metabolism, brown fat (in infants), action of hormones (thyroid hormone, catecholamines), and from the environment.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q26",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "According to the heat-loss diagram, which mechanism accounts for the largest proportion (60%) of body heat loss?",
+      "options": [
+        "Evaporation",
+        "Conduction to air",
+        "Radiation",
+        "Conduction to objects"
+      ],
+      "correctIndex": 2,
+      "explanation": "In the heat loss diagram, radiation (heat waves) accounts for 60% of heat loss, followed by evaporation (22%), conduction to air (15%), and conduction to objects (3%).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q27",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "According to the heat-loss diagram, what percentage of total heat loss occurs through evaporation?",
+      "options": [
+        "3%",
+        "15%",
+        "22%",
+        "60%"
+      ],
+      "correctIndex": 2,
+      "explanation": "The heat-loss diagram shows evaporation accounts for 22% of heat loss.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q28",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "In the heat-loss diagram, what percentages are attributed to conduction to air and conduction to objects, respectively?",
+      "options": [
+        "60% and 22%",
+        "15% and 3%",
+        "22% and 15%",
+        "3% and 15%"
+      ],
+      "correctIndex": 1,
+      "explanation": "The diagram specifies conduction to air as 15% and conduction to objects as 3%.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q29",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which route contributes only a small amount to total body heat loss alongside conduction, radiation, convection, and vaporization?",
+      "options": [
+        "Sweating in dry air",
+        "Urine and feces",
+        "Muscle contraction",
+        "Brown fat metabolism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heat loss occurs via conduction, radiation, convection, vaporization, and a small amount through urine and feces.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q30",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "How is 'conduction' defined in body temperature regulation?",
+      "options": [
+        "Transfer of heat away from a surface by successive currents of air or water",
+        "Transfer of heat by infrared electromagnetic waves without contact",
+        "Transfer of heat between objects or substances at different temperatures that are in contact with one another",
+        "Removal of heat exclusively by vaporization of water on skin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Conduction is the transfer of heat between objects or substances at different temperatures that are in contact with one another.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q31",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What is 'tissue conductance'?",
+      "options": [
+        "The percentage of heat lost through infrared radiation",
+        "The rate at which heat is transferred from the deep tissues to the skin",
+        "The volume of sweat evaporated per hour",
+        "The rate at which blood flows through skeletal muscle during shivering"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tissue conductance is defined as the rate at which heat is transferred from the deep tissues to the skin.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q32",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What determines heat conduction to the skin by the blood?",
+      "options": [
+        "The degree of vasoconstriction of the arterioles",
+        "The thickness of dark clothing",
+        "The humidity of the surrounding room",
+        "The amount of prostaglandin in the urine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Heat conduction to the skin by the blood is controlled by the degree of vasoconstriction of the arterioles.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q33",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which mechanism is defined as the transfer of heat away from a surface by successive currents of air or water?",
+      "options": [
+        "Conduction",
+        "Radiation",
+        "Convection",
+        "Vaporization"
+      ],
+      "correctIndex": 2,
+      "explanation": "Convection is the transfer of heat away from a surface by successive currents of air or water.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q34",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which two everyday examples illustrate how convection is greatly aided when either the object or the medium moves?",
+      "options": [
+        "Wearing dark clothes in sunlight and curling up during sleep",
+        "A subject swimming through water and a fan blowing air through a room",
+        "Feeling chilly near cold walls and sweating in humid weather",
+        "Touching a cold metal object and shivering"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convection is greatly aided if the object moves in the medium (e.g., swimming through water) or the medium moves past the object (e.g., a fan blowing air through a room).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q35",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which heat-loss mechanism involves infrared electromagnetic radiation between objects at different temperatures that are NOT in contact?",
+      "options": [
+        "Conduction",
+        "Convection",
+        "Radiation",
+        "Vaporization"
+      ],
+      "correctIndex": 2,
+      "explanation": "Radiation is the transfer of heat by infrared electromagnetic radiation from one object to another at a different temperature with which it is not in contact.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q36",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "A person enters a room whose air temperature is relatively warm, yet feels chilly because the walls of the room are cold. Which heat-loss mechanism explains this?",
+      "options": [
+        "Vaporization",
+        "Radiation",
+        "Tissue conductance",
+        "Horripilation"
+      ],
+      "correctIndex": 1,
+      "explanation": "An individual can feel chilly in a room with cold walls even though the room air is relatively warm because body heat is lost to the cold walls by infrared radiation.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q37",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Insensible water loss contributing to vaporization occurs from which sites besides sweat on the skin?",
+      "options": [
+        "Subcutaneous fat and arterioles",
+        "Mucous membranes of the mouth and respiratory passages",
+        "Urinary bladder and colon",
+        "Preoptic area of the hypothalamus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vaporization includes vaporization of water on the skin (sweat) and from the mucous membranes of the mouth and respiratory passages (insensible water).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q38",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which thermal process occurs for heat LOSS only (never heat gain)?",
+      "options": [
+        "Conduction",
+        "Radiation",
+        "Convection",
+        "Vaporization"
+      ],
+      "correctIndex": 3,
+      "explanation": "The slide on vaporization explicitly states that it occurs for heat loss only.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q39",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Approximately how much heat is removed by the vaporization of 1 gram of water?",
+      "options": [
+        "0.06 Kcal",
+        "0.6 Kcal",
+        "6.0 Kcal",
+        "60 Kcal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vaporization of 1 g of water removes about 0.6 Kcal of heat.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q40",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "The degree to which sweat vaporizes from the skin depends primarily on which environmental factor?",
+      "options": [
+        "Wall color",
+        "Humidity of the environment",
+        "Atmospheric nitrogen percentage",
+        "Barometric light intensity"
+      ],
+      "correctIndex": 1,
+      "explanation": "The degree to which sweat vaporizes depends on the humidity of the environment.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q41",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which brain structure acts as the body's thermostat for temperature control?",
+      "options": [
+        "Cerebellum",
+        "Hypothalamus",
+        "Basal ganglia",
+        "Pons"
+      ],
+      "correctIndex": 1,
+      "explanation": "The hypothalamus acts as a thermostat and integrates sensory input from warm and cold thermoreceptors.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q42",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "From which five locations does the hypothalamus receive sensory input via warm and cold thermoreceptors?",
+      "options": [
+        "Skin, deep tissues, spinal cord, extra-hypothalamic portions of the brain, and hypothalamus itself",
+        "Skin, lungs, kidneys, adrenal medulla, and liver only",
+        "Mouth, axilla, ear, rectum, and urinary bladder",
+        "Skeletal muscles, brown fat, heart, skin, and bone marrow"
+      ],
+      "correctIndex": 0,
+      "explanation": "The hypothalamus receives information from warm and cold thermoreceptors in the skin, deep tissues, spinal cord, extra-hypothalamic portions of the brain, and the hypothalamus itself.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q43",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which region of the hypothalamus controls reflex responses activated by COLD?",
+      "options": [
+        "Anterior hypothalamus",
+        "Posterior hypothalamus",
+        "Lateral hypothalamus only",
+        "Supraoptic nucleus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflex responses activated by cold are controlled from the posterior hypothalamus.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q44",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which region of the hypothalamus controls reflex responses activated by WARMTH?",
+      "options": [
+        "Posterior hypothalamus",
+        "Anterior hypothalamus",
+        "Spinal cord dorsal horn",
+        "Cerebellar cortex"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflex responses activated by warmth are controlled from the anterior hypothalamus.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q45",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What is the effect of stimulating the anterior hypothalamus versus the posterior hypothalamus on sweating?",
+      "options": [
+        "Anterior stops sweating; posterior causes sweating",
+        "Anterior causes sweating; posterior stops sweating",
+        "Both anterior and posterior stimulate sweating",
+        "Neither affects sweating; only spinal reflexes control sweating"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stimulation of the anterior hypothalamus causes sweating, whereas stimulation of the posterior hypothalamus stops sweating.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q46",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which four types of physiological/behavioral changes are included in temperature regulation mechanisms?",
+      "options": [
+        "Autonomic, somatic, endocrine, and behavioral changes",
+        "Conduction, radiation, convection, and vaporization",
+        "Oral, rectal, axillary, and ear changes",
+        "Pitting, non-pitting, local, and generalized changes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Temperature regulation mechanisms include autonomic, somatic, endocrine, and behavioral changes.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q47",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which set of responses is activated by HEAT to INCREASE heat loss?",
+      "options": [
+        "Cutaneous vasoconstriction, shivering, and horripilation",
+        "Cutaneous vasodilation, sweating, and increased respiration",
+        "Anorexia, apathy, and inertia",
+        "Hunger, curling up, and epinephrine secretion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heat activates mechanisms that increase heat loss: cutaneous vasodilation, sweating, and increased respiration.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q48",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which responses are activated by HEAT specifically to DECREASE heat production?",
+      "options": [
+        "Shivering and hunger",
+        "Anorexia, apathy, and inertia",
+        "Cutaneous vasodilation and sweating",
+        "Increased thyroid hormone and norepinephrine secretion"
+      ],
+      "correctIndex": 1,
+      "explanation": "To decrease heat production in response to heat, the body exhibits anorexia, apathy, and inertia.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q49",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "In the skin capillary diagram during heat exposure, why is lots of heat lost from the blood?",
+      "options": [
+        "Skin capillaries constrict so blood stays deep below the fat layer",
+        "Skin capillaries dilate (open) so that blood flows close to the skin",
+        "Sweat enters the capillaries to cool the red blood cells directly",
+        "Subcutaneous fat dissolves temporarily"
+      ],
+      "correctIndex": 1,
+      "explanation": "During heat exposure, skin capillaries dilate (open) so blood flows close to the skin, allowing lots of heat to be lost from the blood.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q50",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which group of responses is activated by COLD to INCREASE heat production?",
+      "options": [
+        "Cutaneous vasoconstriction, curling up, and horripilation",
+        "Shivering, hunger, increased voluntary activity, and increased norepinephrine and epinephrine secretion",
+        "Cutaneous vasodilation, sweating, and increased respiration",
+        "Anorexia, stretching during sleep, and apathy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cold increases heat production via shivering, hunger, increased voluntary activity, and increased secretion of norepinephrine and epinephrine.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q51",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which responses are activated by COLD specifically to DECREASE heat loss?",
+      "options": [
+        "Shivering, hunger, and epinephrine secretion",
+        "Cutaneous vasoconstriction, curling up, and horripilation",
+        "Sweating and cutaneous vasodilation",
+        "Anorexia and stretching out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cold decreases heat loss through cutaneous vasoconstriction, curling up, and horripilation.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q52",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "In the skin capillary diagram during cold exposure, how does cutaneous vasoconstriction minimize heat loss?",
+      "options": [
+        "Capillaries open wider to speed up heat transfer to the epidermis",
+        "Capillaries constrict (get smaller) so blood cannot get up to the skin surface and flows deep down",
+        "Capillaries reverse blood flow into sweat glands",
+        "Subcutaneous fat migrates above the epidermis"
+      ],
+      "correctIndex": 1,
+      "explanation": "In cold conditions, skin capillaries constrict (get smaller), keeping blood flowing deep down so that very little heat is lost through the skin.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q53",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Regarding behavioral adaptation with clothing, how do dark clothes differ from light-colored clothes?",
+      "options": [
+        "Dark clothes reflect radiated heat, whereas light-colored clothes absorb heat",
+        "Dark clothes absorb radiated heat, whereas light-colored clothes reflect heat",
+        "Both dark and light clothes block convection equally",
+        "Light-colored clothes induce shivering"
+      ],
+      "correctIndex": 1,
+      "explanation": "In behavioral adaptation, dark clothes absorb radiated heat while light-colored clothes reflect heat.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q54",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Why does a person stretch out during sleep in warm conditions versus curl up during sleep in cold conditions?",
+      "options": [
+        "Stretching increases surface area for heat loss, whereas curling up decreases surface area to conserve heat",
+        "Stretching triggers shivering, whereas curling up triggers sweating",
+        "Curling up increases surface area for radiation",
+        "Stretching activates the posterior hypothalamus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stretching at sleep increases surface area (promoting heat loss), while curling up at sleep decreases surface area (reducing heat loss).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q55",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "How is shivering classified physiologically?",
+      "options": [
+        "A voluntary contraction of smooth muscle",
+        "An involuntary response of skeletal muscles",
+        "A direct response of cutaneous arterioles",
+        "A behavioral adaptation occurring only during sleep"
+      ],
+      "correctIndex": 1,
+      "explanation": "Shivering is an involuntary response of skeletal muscles (in addition, cold causes a semiconscious general increase in motor activity).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q56",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "How is fever (pyrexia) defined in terms of the hypothalamic set point?",
+      "options": [
+        "A drop in body temperature below 37°C",
+        "A rise in body temperature due to elevation of the set point above 37°C",
+        "Excessive sweating in a humid environment without a change in set point",
+        "Failure of peripheral thermoreceptors while set point remains at 32°C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fever (pyrexia-hyperthermia) is a rise in body temperature due to elevation of the hypothalamic temperature set point above 37°C.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q57",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Why does a patient experience a chilly sensation and shivering at the onset of fever?",
+      "options": [
+        "Actual body temperature is above the new set point, triggering heat-loss mechanisms",
+        "Temperature receptors signal that actual temperature is below the newly elevated set point, activating temperature-raising mechanisms (cutaneous vasoconstriction and shivering)",
+        "The anterior hypothalamus directly freezes the skin capillaries",
+        "Prostaglandins lower the set point below 35°C"
+      ],
+      "correctIndex": 1,
+      "explanation": "When the set point rises above 37°C, temperature receptors signal that actual body temperature is below the new set point, activating cutaneous vasoconstriction (chilly sensation) and shivering.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q58",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which beneficial effects of hyperthermia are noted in the lecture?",
+      "options": [
+        "Increases sweating efficiency in humid climates",
+        "Helps individuals infected with anthrax, leprosy, and various fungal and viral diseases, and slows the growth of some tumors",
+        "Prevents bradycardia during surgery",
+        "Eliminates the need for hypothalamic thermoreceptors"
+      ],
+      "correctIndex": 1,
+      "explanation": "Benefits of hyperthermia noted include combating infections such as anthrax, leprosy, and various fungal and viral diseases, as well as slowing the growth of some tumors.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q59",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which substances act as endogenous pyrogens (EPs) in the pathogenesis of fever?",
+      "options": [
+        "Cytokines such as IL-1, IL-6, and TNF-α",
+        "Progesterone and thyroid hormone",
+        "Sweat electrolytes and urine",
+        "Epinephrine and norepinephrine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fever is caused by endogenous pyrogens (EPs), e.g., cytokines such as IL-1, IL-6, and TNF-α produced by phagocytic cells (or cells in the CNS acting directly).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q60",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "In the pathogenesis-of-fever cycle diagram, which phagocytic cells respond to endotoxin by releasing IL-1, IL-6, and TNF-α?",
+      "options": [
+        "Adipocytes and brown fat cells",
+        "Monocytes, macrophages, and Kupffer cells",
+        "Skeletal muscle fibers",
+        "Cutaneous arteriolar endothelial cells"
+      ],
+      "correctIndex": 1,
+      "explanation": "The pathogenesis-of-fever diagram shows Endotoxin stimulating Monocytes, Macrophages, and Kupffer cells to release IL-1, IL-6, and TNF-α.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q61",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "On which specific part of the hypothalamus do cytokines act to produce fever, and which mediator do they release there?",
+      "options": [
+        "Posterior hypothalamus; norepinephrine",
+        "Preoptic area of the hypothalamus; prostaglandins",
+        "Lateral hypothalamus; progesterone",
+        "Supraoptic nucleus; ADH"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cytokines act on the preoptic area of the hypothalamus and release prostaglandins in the hypothalamus, which raise the temperature set point and produce fever.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q62",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What is the primary cause of heat exhaustion in a hot, humid environment?",
+      "options": [
+        "Complete absence of sweat production",
+        "Sweat fails to evaporate in the humid air, so excessive sweating occurs without cooling, leading to elevated temperature and dehydration",
+        "Sudden drop in hypothalamic set point below 37°C",
+        "Excessive radiation to cold walls"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a hot humid environment, sweating cannot reduce body temperature because it fails to evaporate; excessive sweating without evaporation causes elevated body temp, nervous system effects, and dehydration.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q63",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What happens if heat exhaustion is not treated?",
+      "options": [
+        "It spontaneously resolves through horripilation",
+        "The temperature regulatory mechanism fails and heat exhaustion becomes heat stroke",
+        "It turns into surgical induced hypothermia",
+        "Progesterone normalizes the set point"
+      ],
+      "correctIndex": 1,
+      "explanation": "If heat exhaustion is not treated, the temperature regulatory mechanism fails and heat exhaustion progresses to heat stroke.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q64",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What is the recommended treatment for heat exhaustion?",
+      "options": [
+        "Immediate ice water immersion only",
+        "Heavy clothes and electric blankets",
+        "Taking the patient to a well-ventilated, cold room and giving IV fluids",
+        "Administering endogenous pyrogens"
+      ],
+      "correctIndex": 2,
+      "explanation": "Heat exhaustion is treated by taking the patient to a well-ventilated, cold room and giving IV fluids (to correct dehydration).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q65",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "In a hot, dry environment, why is failure of sweating so dangerous in heat stroke?",
+      "options": [
+        "Because conduction to air removes 90% of heat",
+        "Because the only way for heat loss in a hot, dry environment is through evaporation of sweat",
+        "Because brown fat activates during dry heat",
+        "Because radiation becomes heat-loss-only"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a hot dry environment, the only way for heat loss is through evaporation of sweat; failure of sweating results in abnormal elevation of body temperature.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q66",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which severe nervous system complications result from abnormal temperature elevation in heat stroke?",
+      "options": [
+        "Bradycardia and apathy",
+        "Convulsions, coma, and even death",
+        "Anorexia and curling up",
+        "Mild chilly sensation only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Failure of sweating in heat stroke raises body temperature enough to affect nervous system activity, causing convulsions, coma, and even death.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q67",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "What emergency treatment should be started immediately for heat stroke?",
+      "options": [
+        "Wrapping in heavy blankets",
+        "Ice water immersion",
+        "Oral hot fluids",
+        "Increasing muscle contraction"
+      ],
+      "correctIndex": 1,
+      "explanation": "Treatment of heat stroke should start immediately using ice water immersion.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q68",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which set of physiological changes occurs when skin or blood is cooled enough to produce hypothermia (temp < 37°C)?",
+      "options": [
+        "Increased respiration, tachycardia, and hypertension",
+        "Metabolic and physiologic slowdown, decreased respiration, bradycardia, low blood pressure, and loss of consciousness",
+        "Cutaneous vasodilation, sweating, and convulsions",
+        "Elevated set point, shivering only, and increased urine output"
+      ],
+      "correctIndex": 1,
+      "explanation": "In hypothermia, cooling lowers body temperature (<37°C), causing metabolic and physiologic slowdown, decreased respiration, bradycardia, low blood pressure, and loss of consciousness.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q69",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "Which individuals are especially prone to developing hypothermia?",
+      "options": [
+        "Subjects with thin subcutaneous fat (e.g., malnourished children and old people) and pre-term babies with immature temperature regulatory mechanisms",
+        "Healthy athletes during heavy exercise in cold climates",
+        "Pregnant and lactating women",
+        "Patients with excessive brown fat metabolism"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hypothermia occurs in subjects with a thin subcutaneous fat layer (e.g., malnourished children and old people) or subjects with immature temperature regulatory mechanisms (pre-term babies).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q70",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "How is hypothermia treated, and what critical precaution must be observed?",
+      "options": [
+        "By ice water immersion; sudden cooling is beneficial",
+        "By using heavy clothes or electric blankets; sudden elevation of temperature is dangerous",
+        "By giving IV cold fluids; dehydration must be induced",
+        "By stimulating the anterior hypothalamus to increase sweating"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hypothermia is treated using heavy clothes or electric blankets, noting that sudden elevation of temperature is dangerous.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q71",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "In what clinical setting mentioned in the lecture has 'induced hypothermia' intentionally been used?",
+      "options": [
+        "Treatment of heat exhaustion",
+        "In surgery",
+        "Management of pregnancy fever",
+        "Regulation of scrotal temperature"
+      ],
+      "correctIndex": 1,
+      "explanation": "Induced hypothermia has been used clinically in surgery.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec02_q72",
+      "sectionId": 2,
+      "sectionName": "Temperature Regulation",
+      "stem": "A pre-term baby with an immature thermoregulatory mechanism develops a core temperature below 37°C, accompanied by bradycardia and decreased respiration. Which condition is this?",
+      "options": [
+        "Heat exhaustion",
+        "Heat stroke",
+        "Hypothermia",
+        "Pyrexia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pre-term babies have immature temperature regulatory mechanisms and are susceptible to hypothermia (<37°C), which presents with metabolic slowdown, decreased respiration, bradycardia, low blood pressure, and loss of consciousness.",
+      "source": "builtin"
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "sectionId": 1,
+  "sectionName": "The Receptors",
+  "questionsCount": 31,
+  "questions": [
+    {
+      "id": "sec01_q01",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Biochemically, a cellular receptor is best defined as which type of macromolecule?",
+      "options": [
+        "A protein",
+        "A phospholipid",
+        "A polysaccharide",
+        "A nucleic acid"
+      ],
+      "correctIndex": 0,
+      "explanation": "A receptor is defined as a protein on the cell membrane, or within the cytoplasm or nucleus, that binds a specific ligand.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q02",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which term refers to the specific molecule (such as a neurotransmitter or hormone) that binds to a receptor?",
+      "options": [
+        "Second messenger",
+        "Ligand",
+        "Chaperonin",
+        "Subunit"
+      ],
+      "correctIndex": 1,
+      "explanation": "A receptor binds to a specific molecule called a ligand, such as a neurotransmitter, hormone, or other substance.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q03",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which two binding characteristics enable a receptor to initiate specific physiologic responses upon interacting with a ligand?",
+      "options": [
+        "Low affinity and broad non-selectivity",
+        "Great affinity and specificity",
+        "Irreversible binding and low sensitivity",
+        "Lipid solubility and electrical neutrality"
+      ],
+      "correctIndex": 1,
+      "explanation": "Receptors bind to a specific ligand with great affinity and specificity as the first step in initiating specific physiologic responses.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q04",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Where are receptors most often found in a cell?",
+      "options": [
+        "Inside the nucleus",
+        "Within the cytoplasm",
+        "On the surface of the cell",
+        "Inside secretory vesicles"
+      ],
+      "correctIndex": 2,
+      "explanation": "Although receptors can be in the cytoplasm or nucleus, they are most often found on the surface of a cell to receive external chemical signals.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q05",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which three cellular locations can contain receptor proteins?",
+      "options": [
+        "Cell membrane, cytoplasm, and nucleus",
+        "Cell membrane, ribosomes, and Golgi apparatus",
+        "Extracellular matrix, cytoplasm, and chromatin",
+        "Cell wall, nuclear pores, and bloodstream"
+      ],
+      "correctIndex": 0,
+      "explanation": "The three locations of cellular receptors are the cell surface (plasma membrane), the cytoplasm, and the nucleus.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q06",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Where do the chemical signals received by cell-surface receptors originate?",
+      "options": [
+        "From nuclear transcription",
+        "Externally from the cell",
+        "From cytoplasmic ribosomes",
+        "From intracellular second messengers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Receptors most often found on the cell surface receive chemical signals originating externally from the cell.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q07",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "What is the immediate physiological consequence of a drug molecule 'locking' onto a receptor site on the cell membrane?",
+      "options": [
+        "Formation of a drug-receptor complex",
+        "Transcription of nuclear mRNA",
+        "Release of molecular chaperones",
+        "Destruction of the lipid bilayer"
+      ],
+      "correctIndex": 0,
+      "explanation": "A drug molecule locks onto a receptor site on the cell membrane to form a drug-receptor complex.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q08",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which of the following is an example of a cellular action directed by external chemical signals binding to receptors?",
+      "options": [
+        "Synthesizing carrier proteins in the bloodstream",
+        "Directing the cell to divide, die, or allow certain molecules to enter or exit",
+        "Converting hydrophilic hormones into hydrophobic hormones",
+        "Transporting secretory cells through blood vessels"
+      ],
+      "correctIndex": 1,
+      "explanation": "External signals received by cell-surface receptors direct a cell to do something—for example, to divide or die, or to allow certain molecules to enter or exit.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q09",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which two sequential steps summarize how cell receptors mediate intercellular communication?",
+      "options": [
+        "Secrete a messenger into blood and degrade it locally",
+        "Receive messages from chemical messengers from other cells and transmit a message into the cell leading to a cellular effect",
+        "Bind DNA in the cytoplasm and pump ions out of the nucleus",
+        "Modify ligands chemically and prevent them from touching the membrane"
+      ],
+      "correctIndex": 1,
+      "explanation": "Receptors receive messages from chemical messengers coming from other cells and transmit a message into the cell leading to a cellular effect.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q10",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "In the receptor interaction model comparing endogenous ligands, agonists, and antagonists, what occurs when an antagonist binds to a receptor?",
+      "options": [
+        "It produces the same effect as the endogenous ligand",
+        "It doubles the intracellular second messenger concentration",
+        "It produces no effect",
+        "It converts the receptor into a nuclear receptor"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both an endogenous ligand and an agonist produce a cellular effect upon binding the receptor, whereas an antagonist binds the receptor and produces no effect.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q11",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which statement correctly compares an agonist and an endogenous ligand upon binding to the same cell-surface receptor?",
+      "options": [
+        "Both produce a cellular effect",
+        "Only the endogenous ligand binds the receptor",
+        "The agonist produces no effect while the endogenous ligand produces an effect",
+        "Both permanently inactivate the receptor"
+      ],
+      "correctIndex": 0,
+      "explanation": "According to the ligand-receptor diagram, binding of either an endogenous ligand or an agonist produces an effect, whereas binding of an antagonist produces no effect.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q12",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which mode of chemical signaling involves messengers carried to distant target cells via the bloodstream?",
+      "options": [
+        "Autocrine",
+        "Paracrine",
+        "Endocrine",
+        "Desensitization"
+      ],
+      "correctIndex": 2,
+      "explanation": "Endocrine chemical signals are borne via the bloodstream to reach target cells.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q13",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "A chemical messenger released by a cell acts solely on neighboring cells within its local environment without entering the bloodstream. What type of signaling is this?",
+      "options": [
+        "Paracrine",
+        "Autocrine",
+        "Endocrine",
+        "Neurocrine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paracrine signaling refers to chemical messengers acting in the local environment on nearby cells.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q14",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "When a cell releases chemical molecules by exocytosis that subsequently bind to receptors on the exact same secreting cell, this is called:",
+      "options": [
+        "Endocrine action",
+        "Paracrine action",
+        "Autocrine action",
+        "Neuroendocrine action"
+      ],
+      "correctIndex": 2,
+      "explanation": "Autocrine signaling involves a chemical messenger acting on the secreting cell itself.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q15",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which term describes neural cells that release chemical signals directly into the bloodstream?",
+      "options": [
+        "Autocrine",
+        "Paracrine",
+        "Neurocrine (neuroendocrine)",
+        "Desensitized"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neurocrine (neuroendocrine) action refers to neural cells that release chemical signals into the bloodstream to act on target cells.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q16",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "In the comparison of endocrine and neuroendocrine action, what common transport medium do both use to reach target cells?",
+      "options": [
+        "Nuclear pores",
+        "The bloodstream",
+        "Adjacent cytoplasmic bridges",
+        "Chaperonin complexes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both endocrine cells and neuroendocrine (neural) cells release hormone molecules into the bloodstream, which carries them to target cells.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q17",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "In the diagram of autocrine and paracrine action, how do both signaling cells release their chemical messengers?",
+      "options": [
+        "Simple diffusion through nuclear pores",
+        "Exocytosis from secretory vesicles derived from the Golgi apparatus",
+        "Direct transport via carrier proteins in blood",
+        "Phagocytosis by neighboring cells"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both autocrine and paracrine diagrams show secretory vesicles budded from the Golgi apparatus fusing with the plasma membrane to release molecules outside the cell.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q18",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "How are multiple receptor types organized within a typical cell?",
+      "options": [
+        "Each cell contains only one receptor type for all hormones",
+        "Numerous receptor types are present, and each type is linked to a specific biochemical pathway",
+        "All receptor types share a single nonspecific biochemical pathway",
+        "Each receptor type binds multiple unrelated hormones equally"
+      ],
+      "correctIndex": 1,
+      "explanation": "Numerous receptor types are found within a typical cell, each linked to a specific biochemical pathway and binding only a certain ligand.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q19",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "A cell expresses surface receptors only for Hormone A and none for Hormone B. If both Hormone A and Hormone B reach this cell, what will happen?",
+      "options": [
+        "Both hormones will bind to the Hormone A receptors",
+        "It will act as a target cell only for Hormone A",
+        "It will act as a target cell only for Hormone B",
+        "Neither hormone will bind because both must be present"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each receptor type recognizes and binds only a certain ligand; a cell possessing only receptors for Hormone A is a target cell for Hormone A alone.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q20",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "What enables a single cell to act as a target cell for both Hormone A and Hormone B simultaneously?",
+      "options": [
+        "Hormone A and Hormone B share the exact same single receptor type",
+        "The cell expresses both specific receptor types—one recognizing Hormone A and the other recognizing Hormone B",
+        "Hormone B converts Hormone A into an intracellular messenger",
+        "The cell lacks a lipid bilayer"
+      ],
+      "correctIndex": 1,
+      "explanation": "As illustrated in the target cell diagram, a target cell for both hormones A and B carries specific receptors for Hormone A and specific receptors for Hormone B.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q21",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "What determines whether a hormone's cellular receptor protein is located on the plasma membrane or inside the cell?",
+      "options": [
+        "The number of ribosomes in the cell",
+        "The chemical nature of the hormone (lipophilic or lipophobic)",
+        "Whether the hormone is secreted by an endocrine or paracrine cell",
+        "The presence of up-regulation or down-regulation"
+      ],
+      "correctIndex": 1,
+      "explanation": "The location of cellular receptor proteins depends on the chemical nature of the hormone—specifically whether it is lipophilic or lipophobic.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q22",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "What are the two major structural categories of cellular receptors based on location?",
+      "options": [
+        "Endocrine receptors and paracrine receptors",
+        "Membrane receptors and intracellular receptors",
+        "Chaperone receptors and ribosomal receptors",
+        "First-messenger receptors and second-messenger receptors"
+      ],
+      "correctIndex": 1,
+      "explanation": "Receptors are classified into two main types: membrane receptors and intracellular receptors.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q23",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which type of signal molecule binds to cell-surface (membrane) receptors because it cannot cross the plasma membrane?",
+      "options": [
+        "Small hydrophobic signal molecule",
+        "Lipophilic steroid molecule",
+        "Hydrophilic (lipophobic) signal molecule",
+        "Retinoid molecule"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hydrophilic (lipophobic) hormones cannot pass through the plasma membrane, so they bind to cell-surface membrane receptors.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q24",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Hormones that cannot pass through the plasma membrane produce their intracellular effects by:",
+      "options": [
+        "Binding directly to chromatin in the nucleus",
+        "Using second messengers",
+        "Dissolving through the phospholipid tails",
+        "Binding to cytoplasmic chaperonins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hormones that cannot pass through the plasma membrane bind membrane receptors and use 2nd messengers to trigger cellular effects.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q25",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "How do small hydrophobic signal molecules typically travel before diffusing across the plasma membrane to reach intracellular receptors?",
+      "options": [
+        "Inside ion channels",
+        "Bound to a carrier protein",
+        "Packaged inside Golgi vesicles",
+        "Attached to peripheral membrane proteins"
+      ],
+      "correctIndex": 1,
+      "explanation": "As shown in the intracellular receptor diagram, small hydrophobic signal molecules are transported by a carrier protein before entering the cell to bind an intracellular receptor.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q26",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Which two subdivisions belong to membrane receptors?",
+      "options": [
+        "Cytoplasmic receptors and nuclear receptors",
+        "Peripheral membrane protein receptors and trans-membrane receptors",
+        "Agonist receptors and antagonist receptors",
+        "Autocrine receptors and paracrine receptors"
+      ],
+      "correctIndex": 1,
+      "explanation": "Membrane receptors are divided into peripheral membrane protein receptors and trans-membrane receptors.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q27",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "Peripheral membrane protein receptors are specific mostly for which groups of hormones?",
+      "options": [
+        "Steroid, thyroid, and retinoid hormones",
+        "Protein, peptide, and catecholamine hormones",
+        "Lipophilic hormones only",
+        "Cholesterol and fatty acid derivatives"
+      ],
+      "correctIndex": 1,
+      "explanation": "Peripheral membrane protein receptors are specific mostly for protein, peptide, and catecholamine hormones.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q28",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "In the schematic of a trans-membrane receptor across the lipid bilayer, which three segments are represented by E, P, and I?",
+      "options": [
+        "Endocrine, paracrine, and intracellular segments",
+        "Extracellular, plasma membrane (lipid bilayer), and intracellular segments",
+        "Exocytosis, pinocytosis, and ion segments",
+        "Enzyme, peptide, and inositol segments"
+      ],
+      "correctIndex": 1,
+      "explanation": "A trans-membrane receptor spans the plasma membrane, featuring an extracellular region (E), a plasma-membrane spanning region (P), and an intracellular region (I).",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q29",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "How many glycoprotein subunits make up the ligand-gated ion channel receptor traversing the cell membrane in the gating diagram?",
+      "options": [
+        "Two glycoprotein subunits",
+        "Three glycoprotein subunits",
+        "Five glycoprotein subunits",
+        "Seven glycoprotein subunits"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ion-channel receptor diagram explicitly depicts five glycoprotein subunits traversing the cell membrane.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q30",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "In the cell-surface acetylcholine receptor diagram, which subunit types form the five-subunit complex?",
+      "options": [
+        "α, β, γ, δ",
+        "α, β, ε, ζ",
+        "E, P, I, M",
+        "A, B, C, D"
+      ],
+      "correctIndex": 0,
+      "explanation": "The cell-surface acetylcholine receptor diagram labels the subunits as α (two copies), β, γ, and δ.",
+      "source": "builtin"
+    },
+    {
+      "id": "sec01_q31",
+      "sectionId": 1,
+      "sectionName": "The Receptors",
+      "stem": "According to the cell-surface receptor lipid-bilayer diagram, which ions are shown predominantly outside the cell versus inside the cell?",
+      "options": [
+        "K+ outside; Na+, Cl-, and Ca2+ inside",
+        "Na+, Cl-, and Ca2+ outside; K+ inside",
+        "Ca2+ and K+ outside; Na+ and Cl- inside",
+        "Cl- outside; Na+, Ca2+, and K+ inside"
+      ],
+      "correctIndex": 1,
+      "explanation": "The diagram shows Na+, Cl-, and Ca2+ outside the cell and K+ inside the cell.",
+      "source": "builtin"
+    }
+  ]
+}
